@@ -6,6 +6,8 @@ OAuth 2.0 is an open authorization protocol which enables applications(or servic
  - Client – An application making requests to protected resources on behalf of the owner. It can be a web app server, a mobile app, or a client side (e.g. javascript) application.
  - Authorization Server – Server issuing access tokens to client after successfully authentication the resource owner and obtaining authorization.
 
+[[images/oauth2.png]]
+
 The sequence of interactions are like
  - Client redirects user to the authorization server. User login and approve client access to the resource. 
  - Authorization server redirects back to client with the access code. 
