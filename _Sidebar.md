@@ -1,5 +1,0 @@
- - Home
-  - Authorization server
-  - Resource server
-  - Client
-  - User
