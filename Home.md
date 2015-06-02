@@ -9,6 +9,7 @@ OAuth 2.0 is an open authorization protocol which enables applications(or servic
 [[images/oauth2.png]]
 
 The sequence of interactions are like
+
 1. Client redirects user to the authorization server. User login and approve client access to the resource. 
 2. Authorization server redirects back to client with the access code. 
 3. Client exchange the access code with an access token from the authorization server. 
